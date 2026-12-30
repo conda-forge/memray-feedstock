@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: memray
-  version: "1.21.0"
+  version: "1.21.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/m/memray/memray-${{ version }}.tar.gz
-  sha256: cd8f6bb76f35b40242e64f69353880d3b6da772f82f715ef218c706534af46da
+  sha256: 33dc678db4a9b56c36c8b772336bf18f32ac4e7a72fe04b5baec289e25261fc4
 
 build:
-  number: 1
+  number: 0
   skip: win
   script:
     - if: aarch64
